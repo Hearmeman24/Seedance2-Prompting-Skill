@@ -1,0 +1,23 @@
+{
+  "name": "ad-craft",
+  "purpose": "The operating system for writing high-performing ad scripts — short-form social/UGC, VSL, and 15-60s spots. It walks a 9-gate path from strategy to a formatted script, grounded in the direct-response canon and advertising-effectiveness science. When building a Seedance prompt for an ad or branded short, this is the source for what the ad must say and how it must persuade, before film-craft handles the cinematic execution.",
+  "when_to_use": "Pull from ad-craft whenever the Seedance video has a selling/persuasion objective — a commercial, promo, UGC ad, VSL, sales video, or branded short. Use it to set the single-minded proposition, diagnose the buyer's awareness/sophistication, choose the persuasion structure, engineer the hook and CTA, apply platform-native craft, and QA against effectiveness principles.",
+  "files": [
+    { "file": "ad-craft.md", "covers": "Router + the 9-gate workflow (job/spine, audience, awareness & sophistication, structure, hook+retention, CTA, platform craft, effectiveness QA, AV formatting); which reference to read per gate and the two AI defaults to fight." },
+    { "file": "strategy.md", "covers": "Strategy & the brief: the Single-Minded Proposition (Reeves' three tests), the buyer, Schwartz's 5 awareness stages and 5 sophistication levels, unique mechanism and reason-why proof." },
+    { "file": "structures.md", "covers": "Persuasion structures and when to use which — PAS, BAB, AIDA, FAB, 4 Ps/4 Us, the VSL 10-step, StoryBrand — selected by awareness stage, length, and objective." },
+    { "file": "hooks-and-cta.md", "covers": "The two highest-variance moments: the hook / first 1-3 seconds (stacked visual+verbal triggers, designed for sound-off) and the slippery slide, plus CTA & conversion (one ask, friction, placement)." },
+    { "file": "platform-format.md", "covers": "Platform-native build craft: universal native-feel rules and per-platform specs/multipliers for Meta/Reels, TikTok, and YouTube/Shorts — vertical, sound-design, UI-safe zones, creator-led feel." },
+    { "file": "effectiveness.md", "covers": "The science QA layer: Binet & Field 60/40 and long-and-short, emotion vs rational, ESOV/fame, Ehrenberg-Bass distinctiveness & mental availability, and System1 right-brain Character+Incident+Place." },
+    { "file": "script-formatting.md", "covers": "AV two-column script formatting (picture/sound side by side), the production heading block, capitalization convention, and the full pre-ship QA checklist." },
+    { "file": "sources.md", "covers": "Verified, free, link-checked source directory attributing each framework to its origin (Google ABCD, TikTok, Meta, IPA, System1, the DR canon) for credible citation." }
+  ],
+  "extraction_checklist": [
+    "The Single-Minded Proposition: the one ownable benefit in one sentence, plus the buyer's awareness stage and market sophistication level (sets the lead and how the claim is treated).",
+    "The chosen persuasion structure (PAS/BAB/AIDA/FAB/VSL/etc.) matched to awareness + length + objective, framing the shot-by-shot beat order.",
+    "A hook for the first 1-3 seconds that works sound-off: at least one visual trigger + one verbal trigger reinforcing the same promise (this is the opening Seedance shot).",
+    "A single, specific CTA (verb + concrete outcome, friction reduced) placed at peak conviction, present in both on-screen text and voice.",
+    "Platform-native execution: correct aspect ratio (typically 9:16), UI-safe framing, sound-on-design, and an authentic creator-led / native feel rather than a glossy 'ad' look.",
+    "Effectiveness QA: present, resolved emotion (not neutral); distinctive brand assets shown early; right-brain Character + Incident + Place rather than the talking-head + caption-text default."
+  ]
+}

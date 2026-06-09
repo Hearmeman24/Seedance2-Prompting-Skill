@@ -1,0 +1,20 @@
+{
+  "name": "film-craft",
+  "purpose": "A decision-oriented craft system for writing, directing, and composing like a master filmmaker — so every beat, line, cut, frame, and light traces back to what the story is about. When building a Seedance prompt, this is the source for the cinematic execution layer: shot design, staging, lighting, camera movement, editing grammar, and visually-precise shot-level prose.",
+  "when_to_use": "Pull from film-craft whenever a Seedance prompt needs cinematic specificity — designing shots/coverage, framing and angle, camera movement, lighting, the cut/continuity, mise-en-scene, or character/dialogue subtext that the on-screen action must carry. Also for diagnosing why a generated shot feels generic, flat, or 'merely competent.'",
+  "files": [
+    { "file": "film-craft.md", "covers": "Router + the six operating laws (charge before content, theme decides style, subtext over text, conflict is dimension, ration the extreme, impose a point of view); how to anchor on the spine and which reference to load per task." },
+    { "file": "screenwriting.md", "covers": "Story on the page: structure/acts/sequences, the scene as smallest unit, character (want/need, arc, ghost/lie), dialogue & subtext, theme/premise, and screenplay format/visual writing." },
+    { "file": "directing.md", "covers": "Translating text into performance and image: spine/super-objective, tone, the director's script analysis, directing actors (playable verbs, the 'as if' adjustment), blocking & staging, and deconstructed master-director techniques." },
+    { "file": "cinematography.md", "covers": "Scene composition: framing & shot sizes, camera angles and their psychological meaning, camera movement, lighting, editing & continuity grammar (180/eyeline/match-on-action/Rule of Six/montage), and mise-en-scene/visual subtext." },
+    { "file": "sources.md", "covers": "Verified, free, link-checked source directory attributing each technique to AFI/ASC/WGA/DGA and the masters, for credible citation." }
+  ],
+  "extraction_checklist": [
+    "The one-sentence spine: name in a single declarative sentence what the shot/sequence is emotionally about, and derive every visual choice from it (do not decorate).",
+    "Framing, shot size, and camera angle that carry the meaning — chosen for psychological effect, not defaulted to a neutral medium shot.",
+    "Camera movement tied to a beat (push-in/dolly/handheld/crane/dolly-zoom) — motion that changes a charge, never motion for its own sake.",
+    "Lighting and mise-en-scene that express subtext indirectly (direction, quality, contrast, color, withheld light; behavior and composition over announcement).",
+    "Editing/continuity grammar where multiple shots are implied (cut motivation, eyeline/180 consistency, match-on-action, montage logic).",
+    "Rationed extremes: reserve the most aggressive lens/tilt/cut/close-up for a peak moment and establish a baseline 'normal' first, so the deviation lands."
+  ]
+}
